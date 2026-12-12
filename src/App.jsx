@@ -1,8 +1,8 @@
 
-import { createHashRouter, RouterProvider } from 'react-router-dom'
+import { createBrowserRouter, RouterProvider } from 'react-router-dom'
 import './App.css'
 import Home from './pages/Home/Home'
-const router = createHashRouter([
+const router = createBrowserRouter([
   {
     path :"/" ,
     element : <Home />
